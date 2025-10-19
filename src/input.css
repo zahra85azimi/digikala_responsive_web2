@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  direction: rtl;
+  font-family: IRANYEKAN;
+}
+
+@font-face {
+  font-family: IRANYEKAN;
+  src: url(../fonts/iranyekanwebregular.e31c09af.woff2);
+}
+@font-face {
+  font-family: adad;
+  src: url(../fonts/IRANSansXFaNum-Thin.ttf);
+}
+.adad {
+  font-family: adad;
+}
